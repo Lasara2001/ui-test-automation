@@ -1,2 +1,5 @@
-config.bat
+# Environment files
+
+# Node
 node_modules
+config.bat
